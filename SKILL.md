@@ -1,13 +1,6 @@
 ---
 name: code-review-assistant
-description: 全面的代码审查助手，检查代码质量、安全漏洞、性能问题
-version: 2.0.0
-author: zwlh
-tags:
-  - code-review
-  - quality
-  - security
-  - performance
+description: Comprehensive code review assistant for code quality, security vulnerabilities, and performance issues. Use this skill when you need to review code for bugs, security issues, performance problems, maintainability concerns, or test coverage.
 ---
 
 # Code Review Assistant

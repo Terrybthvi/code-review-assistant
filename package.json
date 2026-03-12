@@ -1,0 +1,35 @@
+{
+  "name": "code-review-assistant",
+  "version": "2.0.0",
+  "description": "全面的代码审查助手，检查代码质量、安全漏洞、性能问题",
+  "author": "zwlh",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "quality",
+    "security",
+    "performance",
+    "claude-code",
+    "skill"
+  ],
+  "skill": {
+    "name": "code-review-assistant",
+    "description": "全面的代码审查助手，检查代码质量、安全漏洞、性能问题",
+    "tags": [
+      "code-review",
+      "quality",
+      "security",
+      "performance"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zwlh/code-review-assistant"
+  },
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "docs/",
+    "references/"
+  ]
+}
